@@ -1,0 +1,194 @@
+@import "tailwindcss";
+
+:root {
+  --background: #fefcf9;
+  --foreground: #201a2e;
+
+  /* JAVA brand palette */
+  --color-primary-50: #f1eefb;
+  --color-primary-100: #e1daf6;
+  --color-primary-200: #c3b6ed;
+  --color-primary-300: #9d8adf;
+  --color-primary-400: #7257cc;
+  --color-primary-500: #4f38a8;
+  --color-primary-600: #392a83;
+  --color-primary-700: #2b1e64;
+  --color-primary-800: #1f1649;
+  --color-primary-900: #150f33;
+  --color-primary: #2b1e64;
+
+  --color-secondary-50: #eef8f0;
+  --color-secondary-100: #d3edd9;
+  --color-secondary-200: #a7dbb4;
+  --color-secondary-300: #75c489;
+  --color-secondary-400: #46a862;
+  --color-secondary-500: #2c8a49;
+  --color-secondary-600: #1f6e39;
+  --color-secondary-700: #18572e;
+  --color-secondary-800: #144524;
+  --color-secondary-900: #0f321a;
+  --color-secondary: #1f6e39;
+
+  --color-accent-50: #fef6ea;
+  --color-accent-100: #fde9c8;
+  --color-accent-200: #fbd08d;
+  --color-accent-300: #f7b355;
+  --color-accent-400: #f2972a;
+  --color-accent-500: #e07c12;
+  --color-accent-600: #bd600d;
+  --color-accent-700: #96490f;
+  --color-accent-800: #793a12;
+  --color-accent-900: #633012;
+  --color-accent: #e07c12;
+
+  --color-surface: #ffffff;
+  --color-surface-muted: #f6f3ee;
+
+  --color-neutral-50: #faf9f7;
+  --color-neutral-100: #f2efe9;
+  --color-neutral-200: #e6e1d8;
+  --color-neutral-300: #d2cabb;
+  --color-neutral-400: #ab9f8b;
+  --color-neutral-500: #837765;
+  --color-neutral-600: #635a4c;
+  --color-neutral-700: #4a433a;
+  --color-neutral-800: #332e28;
+  --color-neutral-900: #211d19;
+
+  --color-success: #1f6e39;
+  --color-warning: #e07c12;
+  --color-danger: #b3261e;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+
+  --color-primary-50: var(--color-primary-50);
+  --color-primary-100: var(--color-primary-100);
+  --color-primary-200: var(--color-primary-200);
+  --color-primary-300: var(--color-primary-300);
+  --color-primary-400: var(--color-primary-400);
+  --color-primary-500: var(--color-primary-500);
+  --color-primary-600: var(--color-primary-600);
+  --color-primary-700: var(--color-primary-700);
+  --color-primary-800: var(--color-primary-800);
+  --color-primary-900: var(--color-primary-900);
+  --color-primary: var(--color-primary);
+
+  --color-secondary-50: var(--color-secondary-50);
+  --color-secondary-100: var(--color-secondary-100);
+  --color-secondary-200: var(--color-secondary-200);
+  --color-secondary-300: var(--color-secondary-300);
+  --color-secondary-400: var(--color-secondary-400);
+  --color-secondary-500: var(--color-secondary-500);
+  --color-secondary-600: var(--color-secondary-600);
+  --color-secondary-700: var(--color-secondary-700);
+  --color-secondary-800: var(--color-secondary-800);
+  --color-secondary-900: var(--color-secondary-900);
+  --color-secondary: var(--color-secondary);
+
+  --color-accent-50: var(--color-accent-50);
+  --color-accent-100: var(--color-accent-100);
+  --color-accent-200: var(--color-accent-200);
+  --color-accent-300: var(--color-accent-300);
+  --color-accent-400: var(--color-accent-400);
+  --color-accent-500: var(--color-accent-500);
+  --color-accent-600: var(--color-accent-600);
+  --color-accent-700: var(--color-accent-700);
+  --color-accent-800: var(--color-accent-800);
+  --color-accent-900: var(--color-accent-900);
+  --color-accent: var(--color-accent);
+
+  --color-surface: var(--color-surface);
+  --color-surface-muted: var(--color-surface-muted);
+
+  --color-neutral-50: var(--color-neutral-50);
+  --color-neutral-100: var(--color-neutral-100);
+  --color-neutral-200: var(--color-neutral-200);
+  --color-neutral-300: var(--color-neutral-300);
+  --color-neutral-400: var(--color-neutral-400);
+  --color-neutral-500: var(--color-neutral-500);
+  --color-neutral-600: var(--color-neutral-600);
+  --color-neutral-700: var(--color-neutral-700);
+  --color-neutral-800: var(--color-neutral-800);
+  --color-neutral-900: var(--color-neutral-900);
+
+  --color-success: var(--color-success);
+  --color-warning: var(--color-warning);
+  --color-danger: var(--color-danger);
+
+  --font-sans: var(--font-inter);
+  --font-heading: var(--font-jakarta);
+
+  --animate-fade-in: fade-in 0.6s ease-out;
+
+  @keyframes fade-in {
+    from {
+      opacity: 0;
+      transform: translateY(12px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+}
+
+/* Prepared (not yet activated) dark theme tokens for a future dark mode. */
+.dark {
+  --background: #14111d;
+  --foreground: #f2efe9;
+  --color-surface: #1c1830;
+  --color-surface-muted: #241f3a;
+  --color-primary: #9d8adf;
+  --color-secondary: #75c489;
+  --color-accent: #f7b355;
+}
+
+@media (prefers-color-scheme: dark) {
+  /* Reserved for future automatic dark mode. Currently the site forces a
+     light, high-contrast theme regardless of system preference so brand
+     colors stay accurate; flip this block on when dark mode ships. */
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans), Arial, Helvetica, sans-serif;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading), var(--font-sans), sans-serif;
+}
+
+::selection {
+  background: var(--color-accent-200);
+  color: var(--color-primary-900);
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-accent-500);
+  outline-offset: 2px;
+  border-radius: 2px;
+}
+
+.container-site {
+  width: 100%;
+  max-width: 80rem;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 1.25rem;
+  padding-right: 1.25rem;
+}
+
+@media (min-width: 1024px) {
+  .container-site {
+    padding-left: 2rem;
+    padding-right: 2rem;
+  }
+}
